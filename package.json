@@ -1,0 +1,28 @@
+{
+  "name": "firstproyect",
+  "version": "1.0.0",
+  "description": "curso sobre express",
+  "keywords": [],
+  "license": "MIT",
+  "author": "Julio Nieto <jsoftsolutions1@gmail.com>",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node --watch src/server.js",
+    "start": "node src/server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@prisma/client": "^6.19.2",
+    "@prisma/engines": "^7.4.1",
+    "bcryptjs": "^3.0.3",
+    "body-parser": "^2.2.2",
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3",
+    "pg": "^8.18.0"
+  },
+  "devDependencies": {
+    "prisma": "^6.19.2"
+  }
+}
